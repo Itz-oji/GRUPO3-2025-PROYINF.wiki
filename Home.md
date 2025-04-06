@@ -2,4 +2,4 @@
 
 * [Objetivos y criterios de éxito](https://github.com/Itz-oji/GRUPO6-2025-PROYINF/wiki/Objetivos-y-criterios-de-%C3%A9xito.#objetivos)
 * [Modelo de dominio](https://github.com/Itz-oji/GRUPO6-2025-PROYINF/wiki/Modelo-de-dominio)
-* [Diagrama de contexto](https://github.com/Itz-oji/GRUPO6-2025-PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto)
+* [Actores relevantes y Diagrama de contexto](https://github.com/Itz-oji/GRUPO6-2025-PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto)
