@@ -9,3 +9,7 @@
 * Tanto alumnos como profesores deben poder navegar y utilizar la plataforma sin dificultades.
 * El sistema debe corregir los ensayos, mostrar los errores y brindar explicaciones.
 * Tanto alumnos como profesores deben considerar que la plataforma mejora el proceso de estudio y preparación para la PAES.
+
+
+## Diagrama de contexto
+![WhatsApp Image 2025-04-06 at 17 43 39](https://github.com/user-attachments/assets/c884c0c3-0e47-4cef-bf71-8c95c6337b99)
