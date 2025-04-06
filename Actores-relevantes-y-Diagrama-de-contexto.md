@@ -3,7 +3,7 @@
   └── Explicación de que hacen los Profesores en el proyecto
 
 * **Estudiantes**<br>
-  > > └── Explicación de que hacen los Estudiantes en el proyecto
+  > └── Explicación de que hacen los Estudiantes en el proyecto
 * **Sistema de corrección**<br>
   └── Explicación de que hacen el Sistema de corrección en el proyecto 
 
