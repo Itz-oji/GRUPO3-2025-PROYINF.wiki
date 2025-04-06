@@ -1,6 +1,6 @@
 ## Actores:
-● **Profesores**  
-   └── 📘 Encargados de evaluar el desempeño de los estudiantes.
+* **Profesores**<br>
+   └── Explicación de que hacen los Estudiantes en el proyecto
 
 * Estudiantes
 
