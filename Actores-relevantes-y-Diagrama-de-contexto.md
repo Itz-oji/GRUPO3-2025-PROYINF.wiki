@@ -1,13 +1,13 @@
 ## Actores:
-* ###**Profesores**<br>
+* ### **Profesores**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;└── Explicación de que hacen los Profesores en el proyecto
 
 
-* ###**Estudiantes**<br>
+* ### **Estudiantes**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;└── Explicación de que hacen los Estudiantes en el proyecto
 
 
-* ###**Sistema de corrección**<br>
+* ### **Sistema de corrección**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;└── Explicación de que hacen el Sistema de corrección en el proyecto
 
 ## Diagrama de contexto
