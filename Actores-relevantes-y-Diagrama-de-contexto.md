@@ -1,5 +1,5 @@
 ## Actores:
-* Profesores
+* **Profesores**
     └── Explicación de que hacen los profesores en el proyecto
 * Estudiantes
     └── Explicación de que hacen los Estudiantes en el proyecto
