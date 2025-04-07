@@ -1,4 +1,4 @@
-# Actores:
+# Actores relevantes:
 ## Internos
 * ### **Profesores**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;└── Los profesores se encargan de crear los ensayos, organizar las preguntas, publicarlos y revisar reportes de desempeño.
@@ -11,6 +11,10 @@
 * ### **Sistema de corrección**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;└── Se encarga de corregir los ensayos realizados por los estudiantes.
 
+* ### **Administrador**<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;└── Se encarga de la gestión de los datos y de los usuarios.
+
+##Externos
 * ### **Administrador**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;└── Se encarga de la gestión de los datos y de los usuarios.
 
