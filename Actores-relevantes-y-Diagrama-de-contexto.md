@@ -14,7 +14,7 @@
 * ### **Administrador**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;└── Se encarga de la gestión de los datos y de los usuarios.
 
-##Externos
+## Externos
 * ### **Administrador**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;└── Se encarga de la gestión de los datos y de los usuarios.
 
