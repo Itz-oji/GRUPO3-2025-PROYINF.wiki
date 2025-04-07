@@ -14,6 +14,6 @@
   &nbsp;&nbsp;&nbsp;&nbsp;└── Se encarga de la gestión de los datos y de los usuarios.
 
 ## Diagrama de contexto
-![WhatsApp Image 2025-04-06 at 18 11 41](https://github.com/user-attachments/assets/f4651ae2-87ec-49e4-8b8f-456f04a4f969)
+![creo](https://github.com/user-attachments/assets/217badd2-f78e-425d-afc1-65fb2c844075)
 
 
