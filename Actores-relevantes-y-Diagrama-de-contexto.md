@@ -8,9 +8,6 @@
   &nbsp;&nbsp;&nbsp;&nbsp;└── Se encargan de realizar los ensayos, visualizar los ensayos disponibles y revisar los resultados.
 
 
-* ### **Sistema de corrección**<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;└── Se encarga de corregir los ensayos realizados por los estudiantes.
-
 * ### **Administrador**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;└── Se encarga de la gestión de los datos y de los usuarios.
 
