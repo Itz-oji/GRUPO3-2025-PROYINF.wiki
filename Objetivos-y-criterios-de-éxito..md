@@ -8,7 +8,7 @@
 * Los profesores logran generar ensayos personalizados a partir del banco de preguntas y asignarlos a los estudiantes.
 * Tanto alumnos como profesores logran navegar y utilizar la plataforma sin dificultades.
 * El sistema debe corregir los ensayos, mostrar los errores y brindar explicaciones.
-* Tanto alumnos como profesores deben considerar que la plataforma mejora el proceso de estudio y preparación para la PAES.
+* Se considera que la plataforma mejora el proceso de estudio y preparación para la PAES.
 
 
 
