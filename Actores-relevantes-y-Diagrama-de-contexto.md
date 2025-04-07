@@ -15,8 +15,8 @@
   &nbsp;&nbsp;&nbsp;&nbsp;└── Se encarga de la gestión de los datos y de los usuarios.
 
 ## Externos
-* ### **Administrador**<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;└── Se encarga de la gestión de los datos y de los usuarios.
+* ### **Sistema Externo de Autentificación**<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;└── Se encarga de autentificar al usuario.
 
 ## Diagrama de contexto
 ![creo](https://github.com/user-attachments/assets/217badd2-f78e-425d-afc1-65fb2c844075)
