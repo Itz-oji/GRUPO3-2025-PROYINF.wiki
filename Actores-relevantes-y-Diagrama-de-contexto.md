@@ -1,4 +1,5 @@
 # Actores:
+## Internos
 * ### **Profesores**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;└── Los profesores se encargan de crear los ensayos, organizar las preguntas, publicarlos y revisar reportes de desempeño.
 
