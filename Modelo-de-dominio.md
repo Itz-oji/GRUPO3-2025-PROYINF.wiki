@@ -1,4 +1,4 @@
 # Modelo de dominio
-![image](https://github.com/user-attachments/assets/3d13aa43-c4f7-4bb0-95a8-5a5e4b10285e)
+![image](https://github.com/user-attachments/assets/d9d9ea58-74dc-4b3f-9b10-7e739afa8609)
 
 
