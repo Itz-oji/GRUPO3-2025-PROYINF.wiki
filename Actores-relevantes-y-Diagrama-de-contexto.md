@@ -16,7 +16,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;└── Se encarga de autentificar al usuario.
 
 ## Diagrama de contexto
-![image](https://github.com/user-attachments/assets/864d125e-2563-4db8-804d-ee800c56de2b)
+![image](https://github.com/user-attachments/assets/8d57e9ff-eb6b-4266-b5ec-8b587c1b2c45)
 
 
 
