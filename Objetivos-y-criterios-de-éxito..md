@@ -1,8 +1,8 @@
 ## Objetivos: 
-* Facilitar la preparación de los alumnos para la prueba PAES mediante ensayos personalizados.
-* Brindar herramientas a los profesores para gestionar y generar ensayos de manera eficiente.
-* Desarrollar un banco de preguntas editable que los profesores puedan gestionar y actualizar.
-* Implementar un sistema de corrección y retroalimentación que muestre los errores a los estudiantes y les ayude a mejorar.
+* Aumentar la cantidad de ensayos que los alumnos pueden realizar en un mes para la preparación de la prueba PAES mediante ensayos personalizados.
+* Implementar una herramienta que permita a los profesores generar ensayos en menos de una semana.
+* Implementar un banco de preguntas que contenga las principales 4 materias, que sea editable y que los profesores puedan gestionar las preguntas.
+* Implementar un sistema de corrección y retroalimentación automática que muestre los errores a los estudiantes en un plazo máximo de 5 minutos tras enviar sus respuestas.
 
 ## Criterio de éxito:
 * **En relación al Objetivo 1**, se considera exitoso si:
