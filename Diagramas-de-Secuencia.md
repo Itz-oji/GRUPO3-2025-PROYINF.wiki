@@ -1,8 +1,14 @@
 ### Diagrama de secuencia HU:0001
-![image](https://github.com/user-attachments/assets/13aa928f-69cf-412f-ae45-163f5efe145b)
+![image](https://github.com/user-attachments/assets/2d497e83-46f1-4a93-a16e-0dc0c60879e1)
 ### Diagrama de secuencia HU:0002
-![image](https://www.plantuml.com/plantuml/png/XPDHQiCm38RVSmfVe1VemsZMbZ7Os22mFQksEWoE72odiDrcPzWHUh6fZCLn2kgZfU-NeW-ouGmfZtremEQOp9xpw3nGncQGXhT-a8Tvb48wmjSx7gfwvpbZ3-rhk--gnZqmxd07ENBJbA5cTJUVjPQ7920PHlRd7sfcJM6h-MlpXiaVlHNS9dH8aWp8pHoIq7ptscmZyHYoPDobO1m6W-N86MjMLml_wgVpT_0kBXSjJscjHOx6HhBeXAzl4Rfek8PLINAtGMBuZ6o0_GU1Ywohwc8GiHcce6xfvP2HiC2wbYTvWPYSS5tCS-ISofUeNfQifgN3WDRwI1ElEIb7sYWKYVJ_bAvccReXPpjDTnYM6tH1POMkQ4bhalPqyW8dv654pi2weuSHagjvrKuRUh18LUAseADF4hlyyBgPcbMjrEG6oOrz-0K0)
+![image](https://github.com/user-attachments/assets/f0ec9cad-89ea-4b13-8276-19e4001870ea)
+
 ### Diagrama de secuencia HU:0003
-![image](https://github.com/user-attachments/assets/b410f072-a54f-446a-857d-0d7645cb0c14)
+![image](https://github.com/user-attachments/assets/f0fce973-bdc7-4b82-b014-0cd376b40c86)
+
 ### Diagrama de secuencia HU:0004
-![image](https://github.com/user-attachments/assets/dc04066d-7760-463e-a432-4f9450dacb6b)
+![image](https://github.com/user-attachments/assets/31f14ae1-72b5-408b-a466-de601ed080cc)
+
+### Diagrama de secuencia HU:0005
+![image](https://github.com/user-attachments/assets/bf3015cf-964b-4953-b92a-acf8bf66e4af)
+
