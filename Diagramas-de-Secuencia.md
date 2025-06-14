@@ -12,3 +12,7 @@
 ### Diagrama de secuencia HU:0005
 ![image](https://github.com/user-attachments/assets/bf3015cf-964b-4953-b92a-acf8bf66e4af)
 
+### Diagrama de secuencia HU:0006
+![image](https://github.com/user-attachments/assets/971acd8e-9215-4871-a83d-2e612c670521)
+
+
