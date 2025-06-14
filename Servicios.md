@@ -1,5 +1,5 @@
 # Servicio de Autenticación con Google (OAuth 2.0)
-## Este servicio permite a los usuarios autenticarse mediante su cuenta de Google. Solo correos autorizados pueden ingresar al sistema.
+## Este servicio permite a los usuarios autenticarse mediante su cuenta de Google. 
 ### Flujo de uso:
 - El frontend redirige al usuario a /auth/google.
 
