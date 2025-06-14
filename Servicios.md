@@ -7,7 +7,7 @@
 
 - Google redirige al backend en /auth/google/callback.
 
-- El backend verifica si el correo está autorizado (en ALLOWED_EMAILS).
+- El backend verifica el correo (en ALLOWED_EMAILS).
 
 - Si es válido, crea una sesión y redirige al frontend (http://localhost:5173).
 
