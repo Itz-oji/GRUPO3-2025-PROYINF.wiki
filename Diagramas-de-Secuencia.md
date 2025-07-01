@@ -18,5 +18,8 @@
 ### Diagrama de secuencia HU:0007
 ![image](https://github.com/user-attachments/assets/a57cc6be-6615-438d-9923-a7968dbc1795)
 
+### Diagrama de secuencia HU:0008
+![image](https://github.com/user-attachments/assets/e7cb53b8-09c7-4ef4-9c29-e2758d587329)
+
 
 
