@@ -4,3 +4,4 @@
 * [Modelo de dominio](https://github.com/Itz-oji/GRUPO6-2025-PROYINF/wiki/Modelo-de-dominio)
 * [Actores relevantes y Diagrama de contexto](https://github.com/Itz-oji/GRUPO6-2025-PROYINF/wiki/Actores-relevantes-y-Diagrama-de-contexto)
 * [Servicios](https://github.com/Itz-oji/GRUPO6-2025-PROYINF/wiki/Servicios)
+* [Resultados finales](https://github.com/Itz-oji/GRUPO6-2025-PROYINF/wiki/Resultados-finales)
