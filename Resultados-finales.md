@@ -22,4 +22,4 @@ Como lecciones aprendidas, destacamos la importancia de priorizar historias de u
 
 ## Video
 
-[Video](https://youtu.be/zCEdwByDXVo)
+https://youtu.be/zCEdwByDXVo
