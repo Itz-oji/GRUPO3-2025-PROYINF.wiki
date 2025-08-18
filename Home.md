@@ -9,3 +9,4 @@
 * [Resultados finales](https://github.com/Itz-oji/GRUPO6-2025-PROYINF/wiki/Resultados-finales)
 
 ## 2do semestre
+* [Autoevaluación](https://github.com/Itz-oji/GRUPO6-2025-PROYINF/wiki/Autoevaluación-del-Estado-del-Proyecto)
