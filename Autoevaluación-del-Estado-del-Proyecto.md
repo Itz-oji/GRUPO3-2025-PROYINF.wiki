@@ -11,6 +11,7 @@ Durante el desarrollo del proyecto, se logró implementar el núcleo del sistema
 ***
 
 Estados SEMAT:
+
 Stakeholders: Involucrados – Se identificaron claramente los actores principales (profesores y estudiantes) y sus necesidades, pero se requiere mantener retroalimentación constante para asegurar que el desarrollo continúe alineado con sus expectativas.
 
 Opportunity: Identificada – La necesidad de una plataforma de ensayos PAES personalizada es evidente, y representa una oportunidad para mejorar la preparación de los estudiantes; aún falta evaluar el impacto real en términos de uso y satisfacción.
