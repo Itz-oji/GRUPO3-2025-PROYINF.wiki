@@ -26,6 +26,23 @@ Team: Formado – El equipo está comprometido y con roles definidos, aunque se 
 
 Way of Working: Principiante – Se utilizan tecnologías modernas (React, Node, PostgreSQL, Docker), pero aún no se han consolidado buenas prácticas de control de versiones, integración continua, documentación y planificación de pruebas.
 
+Los Alphas que consideramos más importantes son "Way of Working" y "Work". A continuacion se detallará el porqué de cada uno:
+
+* Way of Working: Es esencial para el progreso del proyecto ya que las tecnologías implementadas y prácticas que se utilizan en el desarrollo pueden entorpecer el avance de este mismo por lo que priorizar el ambiente de trabajo ayuda a conseguir un mejor resultado
+
+Algunas medidas que se pueden implementar serian:
+
+1. Sistematizar la forma de trabajo
+2. Estudiar las documentaciones de las tecnologías usadas
+3. Analizar las capacidades del equipo
+
+* Work: Es prioritario realizar un análisis del trabajo que se realiza semanalmente sobre el proyecto para así no estancarnos en el desarrollo, así como repartir de manera correcta las tareas que presenten mayores dificultades para el equipo ya que si no se realiza el proyecto no avanzara de manera fluida
+
+Algunas medidas que se pueden implementar serian:
+
+1. Realizar reuniones semanales o cada 3 días para analizar el progreso del proyecto
+2. Realizar una planificación del trabajo a realizar
+3. Priorizar trabajos más importantes antes
 
 **Riesgos ordenados de mayor a menor exposición** 
 
