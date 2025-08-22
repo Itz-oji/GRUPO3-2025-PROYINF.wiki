@@ -26,6 +26,8 @@ Team: Formado – El equipo está comprometido y con roles definidos, aunque se 
 
 Way of Working: Principiante – Se utilizan tecnologías modernas (React, Node, PostgreSQL, Docker), pero aún no se han consolidado buenas prácticas de control de versiones, integración continua, documentación y planificación de pruebas.
 
+**_Alphas ordenados de mayor a menor exposición_** 
+
 Los Alphas que consideramos más importantes son "Way of Working" y "Work". A continuacion se detallará el porqué de cada uno:
 
 * Way of Working: Es esencial para el progreso del proyecto ya que las tecnologías implementadas y prácticas que se utilizan en el desarrollo pueden entorpecer el avance de este mismo por lo que priorizar el ambiente de trabajo ayuda a conseguir un mejor resultado
@@ -44,7 +46,7 @@ Algunas medidas que se pueden implementar serian:
 2. Realizar una planificación del trabajo a realizar
 3. Priorizar trabajos más importantes antes
 
-**Riesgos ordenados de mayor a menor exposición** 
+**_Riesgos ordenados de mayor a menor exposición_** 
 
 * Mala organización: Tener poca coordinación al momento de implementar o mejorar este trabajo genera retrasos en la entrega de los resultados. **Impacto alto**, ya que a partir de la organización del equipo dependerá el avance que se genere; **Probabilidad de ocurrencia media**, aunque la organización del equipo no suele ser un problema continuo, es frecuente que aparezcan problemas de coordinación en los avances si no se respetan ciertas medidas. Alguna **medida de mitigación** podrían ser destinar ciertos tiempos para dialogar sobre diferentes etapas/estados del proyecto. Y, el estado actual del proyecto, corresponde a estado de **riesgo activo y mitigado**, dado que este riesgo estuvo presente, pero se han aplicado soluciones para poder controlarlo. En consecuencia, este problema se considera como uno de **alta-media exposición**.
 * Pérdida de contraseña: Al olvidar la contraseña del usuario no hay forma de recuperarla ya que no se ha diseñado un sistema para restablecerla con algún dato asociado. **Impacto medio**, ya que al no poder restablecer tu contraseña pierdes el historial de los boletines que se buscaron con anterioridad; **Probabilidad de ocurrencia media**, ya que es algo común que los usuarios olviden sus contraseñas. Alguna **medida de mitigación** podría ser crear un sistema para restablecer la contraseña a través de algún dato del usuario. Actualmente, la página se encuentra en un estado de **riesgo activo y no mitigado**, ya que no ha sido abordado. En consecuencia, este problema se considera como uno de media exposición.
