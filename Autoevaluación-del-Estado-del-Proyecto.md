@@ -26,7 +26,7 @@ Team: Formado – El equipo está comprometido y con roles definidos, aunque se 
 
 Way of Working: Principiante – Se utilizan tecnologías modernas (React, Node, PostgreSQL, Docker), pero aún no se han consolidado buenas prácticas de control de versiones, integración continua, documentación y planificación de pruebas.
 
-**_Alphas ordenados de mayor a menor exposición_** 
+**_Alphas prioritarios_** 
 
 Los Alphas que consideramos más importantes son "Way of Working" y "Work". A continuacion se detallará el porqué de cada uno:
 
