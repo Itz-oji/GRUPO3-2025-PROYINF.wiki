@@ -10,7 +10,7 @@ Durante el desarrollo del proyecto, se logró implementar el núcleo del sistema
 
 ***
 
-Estados SEMAT:
+### ***Estados SEMAT***
 
 Stakeholders: Involucrados – Se identificaron claramente los actores principales (profesores y estudiantes) y sus necesidades, pero se requiere mantener retroalimentación constante para asegurar que el desarrollo continúe alineado con sus expectativas.
 
@@ -26,7 +26,7 @@ Team: Formado – El equipo está comprometido y con roles definidos, aunque se 
 
 Way of Working: Principiante – Se utilizan tecnologías modernas (React, Node, PostgreSQL, Docker), pero aún no se han consolidado buenas prácticas de control de versiones, integración continua, documentación y planificación de pruebas.
 
-**_Alphas prioritarios_** 
+### ***Alphas prioritarios*** 
 
 Los Alphas que consideramos más importantes son "Way of Working" y "Work". A continuacion se detallará el porqué de cada uno:
 
@@ -46,7 +46,7 @@ Algunas medidas que se pueden implementar serian:
 2. Realizar una planificación del trabajo a realizar
 3. Priorizar trabajos más importantes antes
 
-**_Riesgos ordenados de mayor a menor exposición_** 
+### ***Riesgos ordenados de mayor a menor exposición*** 
 
 * Mala organización: Tener poca coordinación al momento de implementar o mejorar este trabajo genera retrasos en la entrega de los resultados. **Impacto alto**, ya que a partir de la organización del equipo dependerá el avance que se genere; **Probabilidad de ocurrencia media**, aunque la organización del equipo no suele ser un problema continuo, es frecuente que aparezcan problemas de coordinación en los avances si no se respetan ciertas medidas. Alguna **medida de mitigación** podrían ser destinar ciertos tiempos para dialogar sobre diferentes etapas/estados del proyecto. Y, el estado actual del proyecto, corresponde a estado de **riesgo activo y mitigado**, dado que este riesgo estuvo presente, pero se han aplicado soluciones para poder controlarlo. En consecuencia, este problema se considera como uno de **alta-media exposición**.
 * Pérdida de contraseña: Al olvidar la contraseña del usuario no hay forma de recuperarla ya que no se ha diseñado un sistema para restablecerla con algún dato asociado. **Impacto medio**, ya que al no poder restablecer tu contraseña pierdes el historial de los boletines que se buscaron con anterioridad; **Probabilidad de ocurrencia media**, ya que es algo común que los usuarios olviden sus contraseñas. Alguna **medida de mitigación** podría ser crear un sistema para restablecer la contraseña a través de algún dato del usuario. Actualmente, la página se encuentra en un estado de **riesgo activo y no mitigado**, ya que no ha sido abordado. En consecuencia, este problema se considera como uno de media exposición.
