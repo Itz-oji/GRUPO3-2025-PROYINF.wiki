@@ -34,7 +34,8 @@
   - La plataforma arma prácticas de preguntas libres o muestra “No hay suficientes preguntas” si aplica.
 
 * **En relación al Objetivo 6**, se considera exitoso si:
-  - 
+  - Profesores al marcar preguntas como libres, estas quedan filtradas y habilitadas para los alumnos.
+  - Al filtrar preguntas, es posible filtrar las libres de las no libres.
 
 
 * **En relación al Objetivo 7**, se considera exitoso si:
