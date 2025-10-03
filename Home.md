@@ -11,3 +11,4 @@
 ## 2do semestre
 * [Autoevaluación](https://github.com/Itz-oji/GRUPO6-2025-PROYINF/wiki/Autoevaluación-del-Estado-del-Proyecto)
 * [Analisis de impacto](https://github.com/Itz-oji/GRUPO3-2025-PROYINF/wiki/An%C3%A1lisis-de-impacto-y-actualizaci%C3%B3n-de-artefactos)
+* [Procesos descritos por el cliente]
