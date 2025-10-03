@@ -28,3 +28,6 @@ Tomando en cuenta los nuevos requerimientos solicitados por el cliente para el p
 
 ### Diagrama de contexto
 ![image](https://github.com/user-attachments/assets/8d57e9ff-eb6b-4266-b5ec-8b587c1b2c45)
+
+## Modelo de dominio
+![image](https://github.com/user-attachments/assets/d9d9ea58-74dc-4b3f-9b10-7e739afa8609)
