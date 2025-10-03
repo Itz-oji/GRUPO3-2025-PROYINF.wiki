@@ -31,3 +31,6 @@ Tomando en cuenta los nuevos requerimientos solicitados por el cliente para el p
 
 ## Modelo de dominio
 ![image](https://github.com/user-attachments/assets/d9d9ea58-74dc-4b3f-9b10-7e739afa8609)
+
+# Justificación
+Los cambios implementados en nuestros artefactos fueron provocados ya que la inclusión de estos requerimientos por parte del cliente genera que nuevos actores externos interactúen de manera directa con nuestro proyecto a su vez también cambian la forma en que nuestras entidades se relacionan entre ella, dado que la inclusión de Google classroom provoca una nueva forma de percibir a los cursos.
