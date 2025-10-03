@@ -1,2 +1,22 @@
 # Análisis de impacto 
 Tomando en cuenta los nuevos requerimientos solicitados por el cliente para el proyecto de plataforma online para ensayos PAES vemos necesario la modificación de nuestro modelo de dominio y diagramas de contexto con ello también nuestros actores relevantes, siendo estos los cambios
+
+## Actores relevantes:
+### Internos
+* #### **Docente**<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;└── Los profesores se encargan de crear los ensayos, organizar las preguntas, publicarlos y revisar reportes de desempeño.
+
+
+* #### **Estudiantes**<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;└── Se encargan de realizar los ensayos, visualizar los ensayos disponibles y revisar los resultados.
+
+
+* #### **Administrador**<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;└── Se encarga de la gestión de los datos y de los usuarios.
+
+### Externos
+* #### **Sistema Externo de Autentificación**<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;└── Se encarga de autentificar al usuario.
+
+### Diagrama de contexto
+![image](https://github.com/user-attachments/assets/8d57e9ff-eb6b-4266-b5ec-8b587c1b2c45)
