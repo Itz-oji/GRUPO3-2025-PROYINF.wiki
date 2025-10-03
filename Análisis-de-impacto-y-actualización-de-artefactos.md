@@ -1,1 +1,2 @@
-# Análisis de impacto 
+## Análisis de impacto 
+Tomando en cuenta los nuevos requerimientos solicitados por el cliente para el proyecto de plataforma online para ensayos PAES vemos necesario la modificación de nuestro modelo de dominio y diagramas de contexto con ello también nuestros actores relevantes
