@@ -10,3 +10,4 @@
 
 ## 2do semestre
 * [Autoevaluación](https://github.com/Itz-oji/GRUPO6-2025-PROYINF/wiki/Autoevaluación-del-Estado-del-Proyecto)
+* [Analisis de impacto]
