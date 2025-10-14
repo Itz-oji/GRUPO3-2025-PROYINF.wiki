@@ -28,3 +28,27 @@ Finalmente, la HU10 potencia la autonomía del estudiante, ya que le permite pra
 
 En conjunto, estas HU consolidan el propósito esencial del proyecto: crear una plataforma educativa dinámica, transparente y orientada a la mejora constante, donde el aprendizaje y la retroalimentación se integran de forma continua y significativa.
 
+* HU de mayor prioridad: HU12 - Guardar intento (histórico personal)
+
+Debido a que aporta un valor directo al usuario, permitiéndole ver su progreso.
+
+Es base necesaria para HU13 (tabla de intentos).
+
+Y sobre todo mejora la experiencia personalizada del sistema.
+
+* Descomposición de la HU12 en tareas
+
+1. Modificar la base de datos
+Crear una tabla intentos con campos: id_usuario, fecha, puntaje, preguntas_correctas, preguntas_totales, etc.
+
+2. Actualizar backend
+Añadir un endpoint /guardar_intento para almacenar los resultados del quiz.
+
+3. Conectar frontend
+Al finalizar el quiz, enviar los datos del intento al backend mediante una petición POST.
+
+4. Validar y probar
+Verificar que los intentos se guardan correctamente y que no se duplican.
+
+5. Registrar en repositorio
+Documentar los cambios en el issue correspondiente con tiempos y descripción.
