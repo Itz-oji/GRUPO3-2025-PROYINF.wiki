@@ -14,4 +14,4 @@
 * [Procesos descritos por el cliente](https://github.com/Itz-oji/GRUPO3-2025-PROYINF/wiki/Proceso-descrito-por-el-cliente)
 * [Planning-Pocker](https://github.com/Itz-oji/GRUPO3-2025-PROYINF/wiki/Planning-Pocker)
 * [Justificación HU](https://github.com/Itz-oji/GRUPO3-2025-PROYINF/wiki/Justificación-de-las-HU)
-* [ATAM](https://github.com/Itz-oji/GRUPO3-2025-PROYINF/wiki/Justificación-de-las-HU)
+* [ATAM](https://github.com/Itz-oji/GRUPO3-2025-PROYINF/wiki/ATAM)
