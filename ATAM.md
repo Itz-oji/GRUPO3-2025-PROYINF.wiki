@@ -9,7 +9,7 @@ Para abordar los requisitos de este concerns es necesario implementar diseños r
 El concerns hace referencia a que la plataforma se comunique con otros sistemas o plataformas como Google Classroom esto para poder mantener los cursos de cada profesor en la plataforma. Esto afecta directamente en atributos de calidad como:<br>
   &nbsp;&nbsp;&nbsp;&nbsp;└── **Usabilidad**: Permite al usuario acceder a multiples servicios desde un mismo sistema<br>
   &nbsp;&nbsp;&nbsp;&nbsp;└── **Seguridad**: Implementa seguridad a la informacion de los clientes esto ya que los datos se encuentran en servicios seguros elegido por el cliente <br>
+Para implementar el concerns se necesita modificar la comunicación del sistema para realizar comunicación con diversas plataformas como Google Classroom o las bases de datos del Demre. La implementación del concerns genera una plataforma más completa y útil para profesores y estudiantes sin embargo aumenta la complejidad arquitectónica del sistema.
 
-
-* **Usabilidad**<br>
+* **Autenticación y control de acceso**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;└──
