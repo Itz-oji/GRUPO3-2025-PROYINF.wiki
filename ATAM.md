@@ -5,7 +5,11 @@
   &nbsp;&nbsp;&nbsp;&nbsp;└── **Portabilidad**: Funcionamiento en distintos entornos y sistemas <br>
   &nbsp;&nbsp;&nbsp;&nbsp;└── **Mantenibilidad**: Se actualiza fácilmente sin duplicar código para cada dispositivo <br>
 Para abordar los requisitos de este concerns es necesario implementar diseños responsivos para la plataforma mediante el uso de Bootstrap u otros frameworks. Esto generaría un diseño responsivo y multiplataforma sin embargo generaría un mayor consumo de recursos del cliente.
-* **Interoperatividad**<br>
-  &nbsp;&nbsp;&nbsp;&nbsp;└──
+* **Interoperabilidad**<br>
+El concerns hace referencia a que la plataforma se comunique con otros sistemas o plataformas como Google Classroom esto para poder mantener los cursos de cada profesor en la plataforma. Esto afecta directamente en atributos de calidad como:<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;└── **Usabilidad**: Permite al usuario acceder a multiples servicios desde un mismo sistema<br>
+  &nbsp;&nbsp;&nbsp;&nbsp;└── **Seguridad**: Implementa seguridad a la informacion de los clientes esto ya que los datos se encuentran en servicios seguros elegido por el cliente <br>
+
+
 * **Usabilidad**<br>
   &nbsp;&nbsp;&nbsp;&nbsp;└──
