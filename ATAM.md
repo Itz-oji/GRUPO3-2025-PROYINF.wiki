@@ -16,4 +16,5 @@ Para implementar este concern, se requiere modificar la comunicación del sistem
   &nbsp;&nbsp;&nbsp;&nbsp;└── **Seguridad**: Solo los usuarios autorizados pueden acceder a las funcionalidades de la plataforma.<br>
 Con el diseño actual del sistema, este concern ya está siendo abordado, ya que se implementó un inicio de sesión mediante OAuth, el cual autentica a los usuarios con sus cuentas institucionales. Esta implementación mejora significativamente la seguridad, al delegar la autenticación en proveedores confiables; sin embargo, genera una dependencia total de dichos proveedores, por lo que si estos fallan, la plataforma también se ve afectada.
 
-
+# Proceso de realización
+Para realizar el proceso de concerns se analizaron los requerimientos del cliente nuevamente para poder definir cuáles eran los principales, una vez definidos se analizó cuales se encontraban implementados y los que no se encontraban implementados como impactaban en la arquitectura del proyecto. Para esto se dedicó un aproximado de 5 horas.
