@@ -12,12 +12,9 @@ Además, al crear el HTTP Request Sampler, lo único que cambiaba en los 3 tipos
 * HTTP Request Method: GET (excepto el último caso, que utiliza POST)
 
 Los path utilizados fueron:
-
-Para ver las asignaturas disponibles: /api/subjects
-
-Para ver las preguntas de la asignatura de matemáticas: /api/questions/matematicas
-
-Para crear un nuevo examen: /api/exams
+* Para ver las asignaturas disponibles: /api/subjects
+* Para ver las preguntas de la asignatura de matemáticas: /api/questions/matematicas
+* Para crear un nuevo examen: /api/exams
 
 Los resultados almacenados en la carpeta loadtests/ corresponden al endpoint /api/questions/matematicas, donde se observa que los tiempos de respuesta se mantienen dentro del rango de los milisegundos, por lo que se encuentran dentro del resultado esperado (menor a 1 segundo).
 
