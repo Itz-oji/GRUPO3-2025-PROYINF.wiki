@@ -1,6 +1,6 @@
 Al utilizar Apache JMeter se consideraron las siguientes opciones para todos los Thread Group:
 
-* Number of Threads: 300
+* Number of Threads: 800
 * Ramp-up period: 10 segundos
 * Loop Count: 1
 
@@ -16,6 +16,5 @@ Los path utilizados fueron:
 * Para ver las preguntas de la asignatura de matemáticas: /api/questions/matematicas
 * Para crear un nuevo examen: /api/exams
 
-Los resultados almacenados en la carpeta loadtests/ corresponden al endpoint /api/questions/matematicas, donde se observa que los tiempos de respuesta se mantienen dentro del rango de los milisegundos, por lo que se encuentran dentro del resultado esperado (menor a 1 segundo).
+Los resultados almacenados en la carpeta loadtests/ corresponden al endpoint /api/subjects, donde se observa que los tiempos de respuesta se encuentran alrededor de los 2 segundos lo que está por sobre lo esperado (menor a 1 segundo).
 
-Se considera que esto ocurre debido a que la cantidad de datos en la base de datos es reducida, lo que facilita las consultas y disminuye el tiempo de procesamiento en el servidor. En todos los casos, el sistema respondió de forma estable y consistente, sin errores de conexión ni degradación perceptible del rendimiento.
