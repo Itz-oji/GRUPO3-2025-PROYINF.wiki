@@ -16,5 +16,5 @@ Los path utilizados fueron:
 * Para ver las preguntas de la asignatura de matemáticas: /api/questions/matematicas
 * Para crear un nuevo examen: /api/exams
 
-Los resultados almacenados en la carpeta loadtests/ corresponden al endpoint /api/subjects, donde se observa que los tiempos de respuesta se encuentran alrededor de los 2 segundos lo que está por sobre lo esperado (menor a 1 segundo).
+Los resultados almacenados en la carpeta loadtests/ corresponden al endpoint /api/subjects, donde se observa que los tiempos de respuesta se encuentran alrededor de los 2 segundos lo que está por sobre lo esperado (menor a 1 segundo) se cree que esto es debido a que la solicitud consulta la tabla completa almacenada en SQL por lo que al ser tan pesado y recibir tantas solicitudes esta toma más tiempo del esperado.
 
