@@ -1,7 +1,7 @@
 Al utilizar Apache JMeter se consideraron las siguientes opciones para todos los Thread Group:
 
-* Number of Threads: 100
-* Ramp-up period: 30 segundos
+* Number of Threads: 300
+* Ramp-up period: 10 segundos
 * Loop Count: 1
 
 Además, al crear el HTTP Request Sampler, lo único que cambiaba en los 3 tipos de prueba fue el path, ya que los datos comunes fueron los siguientes:
