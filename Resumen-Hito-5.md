@@ -1,0 +1,3 @@
+* Para revisión con SonarQube nos tardamos 330 minutos en realizar todas las pruebas, las imágenes se encuentran en la carpeta inspections ubicada en la raíz del proyecto.
+* Para las pruebas de carga tardamos alrededor de 184 minutos, el cual se repartió entre entender cómo funcionaba la herramienta y luego en definir las pruebas y ejecutarlas.
+* Para la Re-Estimación nos tomó 72 minutos en realizarla, incluyendo escribir los cambios planteados.
