@@ -17,3 +17,4 @@
 * [ATAM](https://github.com/Itz-oji/GRUPO3-2025-PROYINF/wiki/ATAM)
 * [Pruebas de carga Apache JMeter](https://github.com/Itz-oji/GRUPO3-2025-PROYINF/wiki/Pruebas-de-carga-Apache-JMeter)
 * [Re-Estimación HUs](https://github.com/Itz-oji/GRUPO3-2025-PROYINF/wiki/Re%E2%80%90Estimacion-HUs)
+* [Resumen Hito 5](https://github.com/Itz-oji/GRUPO3-2025-PROYINF/wiki/Resumen-Hito-5)
