@@ -1,2 +1,2 @@
-# Escala Utilizada
-<img width="973" height="850" alt="image" src="https://github.com/user-attachments/assets/ad026dff-6868-4fad-be18-7bee040b1def" />
+## Escala Utilizada
+Para la nueva escala utilizada consideramos los valores 1/2,1,2,3,5,8,13,21 esto ya que nos permite tener un mejor rango de dificultad para las HUs
