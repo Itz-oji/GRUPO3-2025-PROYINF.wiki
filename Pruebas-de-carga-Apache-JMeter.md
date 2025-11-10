@@ -4,7 +4,8 @@ Al utilizar Apache JMeter se consideraron las siguientes opciones para todos los
 * Ramp-up period: 30 segundos
 * Loop Count: 1
 
-Además, al crear el HTTP Request Sampler, lo único que cambiaba en los 3 tipos de prueba fue el path, ya que los datos comunes fueron los siguientes:
+Donde los resultados esperados es que la API responda en < 1 segundo, esto siguiendo el estándar SLA.<br>
+Por otro lado al crear el HTTP Request Sampler, lo único que cambiaba en los 3 tipos de prueba fue el path, ya que los datos comunes fueron los siguientes:
 
 * Protocol: http
 * Server Name: 127.0.0.1
