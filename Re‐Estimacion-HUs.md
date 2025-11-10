@@ -25,3 +25,5 @@ Una vez trabajado más el backed y la base de datos de la plataforma descubrimos
 
 Consenso: 8 SP<br>
 Al igual que la HU anterior la estimación previa de esta HU fue incorrecta ya que no consideramos la verdadera dificultad de implementar esta solución.
+
+Con esta nueva evaluación de las HUs podemos concluir que la primera estimación de las HUs no fue lo suficientemente precisa lo que llevo a diferencias en el grupo dado la dificultad del mismas.
